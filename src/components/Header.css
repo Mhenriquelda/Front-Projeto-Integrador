@@ -1,0 +1,32 @@
+.header {
+  width: 100%;
+  background-color: white;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+  padding: 1rem;
+}
+.header-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+.button {
+  font-weight: bold;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  text-decoration: none;
+  margin-left: 0.5rem;
+}
+.button-yellow {
+  background-color: #facc15; /* Amarelo */
+  color: black;
+}
+.button-dark {
+  background-color: #111827; /* Preto */
+  color: white;
+}
